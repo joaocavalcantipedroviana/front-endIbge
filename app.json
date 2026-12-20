@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "IBGE Geo",
+    "slug": "ibge-geo-app",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "O app usa sua localização para vincular o local onde você está a um município do IBGE."
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "O app usa sua localização para vincular o local onde você está a um município do IBGE."
+        }
+      ]
+    ]
+  }
+}
