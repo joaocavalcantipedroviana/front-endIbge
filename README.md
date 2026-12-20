@@ -1,7 +1,7 @@
 # ibge-app
 
-**Aluno:** SEU NOME COMPLETO
-**Backend:** https://github.com/Faelreina87/Back-end-ibge
+**Aluno:** João Pedro Viana Cavalcanti 
+**Backend:** https://github.com/joaocavalcantipedroviana/back-end-Ibge
 
 App mobile em **React Native (Expo + TypeScript)** que usa a **API de Localidades do IBGE** e a **localização do usuário (GPS)**, e salva o vínculo entre os dois em um backend próprio (Node + Express + MongoDB).
 
@@ -45,10 +45,10 @@ src/
 
 ## Como rodar
 
-Pré-requisitos: Node 18+, app **Expo Go** atualizado no celular e o [backend](https://github.com/Faelreina87/Back-end-ibge) rodando.
+Pré-requisitos: Node 18+, app **Expo Go** atualizado no celular e o [backend](https://github.com/joaocavalcantipedroviana/back-end-Ibge) rodando.
 
 ```bash
-git clone https://github.com/Faelreina87/Front-end-ibge.git
+git clone https://github.com/joaocavalcantipedroviana/front-endIbge
 cd Front-end-ibge
 npm install
 cp .env.example .env     # edite EXPO_PUBLIC_API_URL
